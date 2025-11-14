@@ -1,4 +1,6 @@
+<!-- hide -->
 # Sitio Web colaborativo (Git collaboration)
+<!-- endhide -->
 
 Practica tus habilidades en Git mientras desarrollas un sitio web típico.
 
@@ -9,7 +11,7 @@ Cada alumno trabajará en un archivo diferente para cada parte diferente del sit
 
 1. El líder del equipo debe hacerle fork a este repositorio de github.com e [invitar a otros colaboradores a ese repositorio](https://github.com/breatheco-de/exercise-git-collabration/blob/master/iOBmU5zYqA.gif).
 
-2. Vamos a realizar [este diseño](https://raw.githubusercontent.com/breatheco-de/exercise-collaborative-html-website/master/website1/designs/thumb.jpg), y [de esta forma pueden dividirlo entre los estudiantes](https://github.com/breatheco-de/exercise-collaborative-html-website/blob/master/website1/designs/guide.jpg?raw=true).
+2. Vamos a realizar [este diseño](https://github.com/breatheco-de/exercise-collaborative-html-website/blob/master/website/designs/thumb.jpg), y [de esta forma pueden dividirlo entre los estudiantes](https://github.com/breatheco-de/exercise-collaborative-html-website/blob/master/website/designs/guide.jpg?raw=true).
 
 3. Cada colaborador tendrá que clonar el nuevo repositorio forkeado por el líder de equipo y desarrollar una parte del sitio web escogido, cada proyecto está dividido en partes dentro del directorio `website/templates/`. Cuando todos tengan su editor de código abierto, pueden iniciar el proyecto con este comando:
 
@@ -23,6 +25,8 @@ $ npx http-server --yes -c-1
 
 5. En cuanto todos entiendan cómo modificar sus archivos y hacer `push` de sus cambios, pueden empezar a buscar ejemplos de componentes en https://getbootstrap.com/ para armar la página según se está pidiendo.
 
+<onlyfor saas="false" withBanner="false">
+  
 ## 🌱 Cómo iniciar este proyecto
 
 **Si eres un estudiante:**
@@ -50,6 +54,8 @@ Para cargar y ver tu sitio web en vivo, ejecuta el siguiente comando:
 ```bash
 $ npx http-server --yes -c-1
 ```
+
+</onlyfor>
 
 ## Implementar el sitio web
 
